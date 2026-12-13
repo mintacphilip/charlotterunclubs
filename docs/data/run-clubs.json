@@ -1,54 +1,10 @@
 {
   "source": "https://www.charlotterunningclub.org/Run-Clubs",
-  "fetchedAt": "2026-12-12T02:31:19.149Z",
+  "fetchedAt": "2026-12-13T01:12:45.430Z",
   "count": 119,
   "changes": {
-    "added": [
-      {
-        "id": "friday-belmont-ladies-run-club-6-30-a-m-",
-        "day": "Friday",
-        "name": "Belmont Ladies Run Club",
-        "location": "The Everyday Market, Belmont, NC",
-        "time": "6:30 a.m.",
-        "links": [
-          {
-            "label": "Facebook",
-            "url": "https://www.facebook.com/share/g/1LpqTuvDgn/?mibextid=wwXIfr"
-          },
-          {
-            "label": "Instagram",
-            "url": "https://www.instagram.com/belmontladiesrunclub"
-          },
-          {
-            "label": "Strava",
-            "url": "https://strava.app.link/MWbbFWSSb6b"
-          }
-        ]
-      }
-    ],
-    "removed": [
-      {
-        "id": "friday-belmont-ladies-run-club-6-30-a-m-",
-        "day": "Friday",
-        "name": "Belmont Ladies Run Club",
-        "location": "Rotating locations in Belmont *Check socials",
-        "time": "6:30 a.m.",
-        "links": [
-          {
-            "label": "Facebook",
-            "url": "https://www.facebook.com/share/g/1LpqTuvDgn/?mibextid=wwXIfr"
-          },
-          {
-            "label": "Instagram",
-            "url": "https://www.instagram.com/belmontladiesrunclub"
-          },
-          {
-            "label": "Strava",
-            "url": "https://strava.app.link/MWbbFWSSb6b"
-          }
-        ]
-      }
-    ]
+    "added": [],
+    "removed": []
   },
   "clubs": [
     {
