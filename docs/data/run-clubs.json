@@ -1,10 +1,24 @@
 {
   "source": "https://www.charlotterunningclub.org/Run-Clubs",
-  "fetchedAt": "2026-12-13T01:12:45.430Z",
-  "count": 119,
+  "fetchedAt": "2026-12-14T00:59:13.314Z",
+  "count": 118,
   "changes": {
     "added": [],
-    "removed": []
+    "removed": [
+      {
+        "id": "friday-black-men-run-6-00-a-m-",
+        "day": "Friday",
+        "name": "Black Men Run",
+        "location": "Trader Joe's - University, Charlotte, NC",
+        "time": "6:00 a.m.",
+        "links": [
+          {
+            "label": "Instagram",
+            "url": "https://www.instagram.com/blackmenrun_clt/"
+          }
+        ]
+      }
+    ]
   },
   "clubs": [
     {
@@ -1240,19 +1254,6 @@
         {
           "label": "Facebook",
           "url": "https://www.facebook.com/Bsummit23"
-        }
-      ]
-    },
-    {
-      "id": "friday-black-men-run-6-00-a-m-",
-      "day": "Friday",
-      "name": "Black Men Run",
-      "location": "Trader Joe's - University, Charlotte, NC",
-      "time": "6:00 a.m.",
-      "links": [
-        {
-          "label": "Instagram",
-          "url": "https://www.instagram.com/blackmenrun_clt/"
         }
       ]
     },
