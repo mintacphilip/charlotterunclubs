@@ -1,64 +1,10 @@
 {
   "source": "https://www.charlotterunningclub.org/Run-Clubs",
-  "fetchedAt": "2026-12-15T06:42:32.067Z",
+  "fetchedAt": "2026-12-16T04:21:29.226Z",
   "count": 118,
   "changes": {
-    "added": [
-      {
-        "id": "saturday-kunu-coffee-run-club-7-30-a-m-",
-        "day": "Saturday",
-        "name": "Kunu Coffee Run Club",
-        "location": "Kunu Coffee, Cornelius, NC",
-        "time": "7:30 a.m.",
-        "links": [
-          {
-            "label": "Instagram",
-            "url": "https://www.instagram.com/kunucoffee/"
-          }
-        ]
-      },
-      {
-        "id": "saturday-slow-runners-of-charlotte-7-30-a-m-",
-        "day": "Saturday",
-        "name": "Slow Runners of Charlotte",
-        "location": "Not Just Coffee - Jay Street, Charlotte, NC",
-        "time": "7:30 a.m.",
-        "links": [
-          {
-            "label": "Instagram",
-            "url": "https://www.instagram.com/slow_runners_of_charlotte/"
-          }
-        ]
-      }
-    ],
-    "removed": [
-      {
-        "id": "saturday-kunu-coffee-run-club-6-30-a-m-",
-        "day": "Saturday",
-        "name": "Kunu Coffee Run Club",
-        "location": "Kunu Coffee, Cornelius, NC",
-        "time": "6:30 a.m.",
-        "links": [
-          {
-            "label": "Instagram",
-            "url": "https://www.instagram.com/kunucoffee/"
-          }
-        ]
-      },
-      {
-        "id": "saturday-slow-runners-of-charlotte-7-00-a-m-",
-        "day": "Saturday",
-        "name": "Slow Runners of Charlotte",
-        "location": "Not Just Coffee - Jay Street, Charlotte, NC",
-        "time": "7:00 a.m.",
-        "links": [
-          {
-            "label": "Instagram",
-            "url": "https://www.instagram.com/slow_runners_of_charlotte/"
-          }
-        ]
-      }
-    ]
+    "added": [],
+    "removed": []
   },
   "clubs": [
     {
